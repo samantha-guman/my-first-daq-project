@@ -1,5 +1,3 @@
-# my-first-daq-project
-A simple data acquisition (DAQ) project using Arduino and Python for real-time sensor data logging and visualization.
 # 🍽️ Tasty Bites Restaurant – Customer & Sales Data Analysis  
 
 **Author:** Emmanuella Opoku  
@@ -54,7 +52,9 @@ Data cleaning was performed first in **Python** (for speed and precision) and la
 
 ---
 
-## 📈 Data Analysis Summary  
+## 📈 Data Analysis Summary
+
+The following figures are retained from the original project documentation and have not been independently verified against the workbook.  
 
 ### 🔹 **Sales Trend**
 - Total Sales (Jul–Oct 2024): **≈ GHS 760,000**
@@ -83,7 +83,7 @@ Top 5 Dishes by Revenue:
 
 ### 🔹 **Customer Feedback**
 - Average score: **4.7 / 5**
-- Higher feedback correlated strongly with higher daily sales — confirming the importance of customer satisfaction.
+- Higher feedback correlated strongly with higher daily sales — suggesting a relationship worth investigating.
 
 ---
 
@@ -100,7 +100,7 @@ Top 5 Dishes by Revenue:
 
 - Tasty Bites has strong customer loyalty and excellent feedback ratings.  
 - Weekends dominate sales, but weekdays present untapped potential.  
-- Promotions and customer satisfaction both directly drive revenue.  
+- Promotions and customer satisfaction are associated with revenue.  
 - Weather plays a small but noticeable role in customer turnout.  
 
 ---
@@ -120,8 +120,8 @@ Top 5 Dishes by Revenue:
 
 | File Name | Description |
 |------------|-------------|
-| `TastyBites_EXCEL_Analysis_Charts.xlsx` | Contains cleaned raw data, summary, feedback, weather impact, menu performance, and customer trends |
-| `Tasty Bites Restaurant Data Insights Presentation.pptx` | Final presentation slides with visuals and key insights |
+| [TastyBites Excel workbook](TastyBites_EXCEL%20analysis_Charts.xlsx) | Contains cleaned raw data, summary, feedback, weather impact, menu performance, and customer trends |
+
 | `README.md` | This file (project documentation) |
 
 
